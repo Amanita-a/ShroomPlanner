@@ -1,0 +1,6 @@
+/node_modules
+.env
+docker-compose.yml
+package-lock.json
+package.json
+text.txt
